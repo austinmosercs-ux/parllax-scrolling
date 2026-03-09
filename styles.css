@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #b300ff;
+    min-height: 220vh;
+}
+
+.container {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: #b300ff;
+}
+
+.circle {
+    position: absolute;
+    top: 12%;
+    left: 8%;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: #ffd447;
+}
+
+.goat-text {
+    position: absolute;
+    top: 20%;
+    right: 10%;
+    font-size: 48px;
+    color: #1c3f95;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.ledgendary-text {
+    position: absolute;
+    left: 12%;
+    bottom: 20%;
+    font-size: 24px;
+    background: #ffd0d0;
+    padding: 0.4rem 0.7rem;
+    border: 2px solid #222;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.photo {
+    position: absolute;
+    right: 10%;
+    bottom: 12%;
+    width: 500px;
+    height: 380px;
+    border: 3px solid #222;
+    display: block;
+}
